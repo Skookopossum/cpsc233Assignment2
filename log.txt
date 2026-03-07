@@ -1,0 +1,235 @@
+Arguments: [battle.txt, log.txt, 12345]
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	10	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 1 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	10	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 4 damage against 3 defense for 1
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	9	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 5 damage against 3 defense for 2
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	7	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 3 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	7	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 5 damage against 3 defense for 2
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	5	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 3 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	5	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 2 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	5	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 5 damage against 3 defense for 2
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	3	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 4 damage against 3 defense for 1
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	2	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 1 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	2	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 2 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	2	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 2 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	2	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 2 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 2 damage against 3 defense for 0
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	2	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 4 damage against 3 defense for 1
+#####
+#P..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	1	FAST	ALIVE	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+
+Pred(1) wants to attack Maxi(2)
+Pred(1) is attacking Maxi(2)
+Pred(1) attacked Maxi(2) for 1 damage against 2 defense for 0
+Maxi(2) wants to attack Pred(1)
+Maxi(2) is attacking Pred(1)
+Maxi(2) attacked Pred(1) for 5 damage against 3 defense for 2
+#####
+#$..#
+#...#
+##.O#
+#####
+NAME   	S	H	STATE	INFO
+Pred(1)	P	King	0	FAST	DEAD	CLAWS 0,0
+Maxi(2)	O	Optimus	10	NORMAL	ALIVE	LEADER	5	3 2,2
+

@@ -1,0 +1,250 @@
+Arguments: [battlebig.txt, logbig.txt, 12345]
+######
+#M.S.#
+#..T.#
+#....#
+#....#
+##OCD#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 0,0
+Pred(2)	S	Scorponok	9	NORMAL	ALIVE	CLAWS 0,2
+Pred(3)	T	Terrorsaur	8	NORMAL	ALIVE	TEETH 1,2
+Maxi(4)	O	Optimus Primal	8	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	6	NORMAL	ALIVE	DEFENDER	4	2 4,3
+
+Pred(1) wants to move EAST
+Pred(1) moving EAST
+Pred(1) wants to move SOUTH
+Pred(1) moving SOUTH
+Pred(2) wants to move EAST
+Pred(2) moving EAST
+Pred(3) wants to move SOUTH
+Pred(3) moving SOUTH
+Maxi(4) wants to attack Pred(3)
+Maxi(4) is attacking Pred(3)
+Maxi(4) attacked Pred(3) for 6 damage against 4 defense for 2
+Maxi(5) wants to attack Pred(3)
+Maxi(5) is attacking Pred(3)
+Maxi(5) attacked Pred(3) for 2 damage against 0 defense for 2
+Maxi(6) wants to attack Pred(3)
+Maxi(6) is attacking Pred(3)
+Maxi(6) attacked Pred(3) for 4 damage against 2 defense for 2
+######
+#.M.S#
+#....#
+#..T.#
+#....#
+##OCD#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 0,1
+Pred(2)	S	Scorponok	9	NORMAL	ALIVE	CLAWS 0,3
+Pred(3)	T	Terrorsaur	2	NORMAL	ALIVE	TEETH 2,2
+Maxi(4)	O	Optimus Primal	8	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	6	NORMAL	ALIVE	DEFENDER	4	2 4,3
+
+Pred(1) wants to move EAST
+Pred(1) moving EAST
+Pred(1) wants to move SOUTH
+Pred(1) moving SOUTH
+Pred(2) wants to move SOUTH
+Pred(2) moving SOUTH
+Pred(3) wants to attack Maxi(4)
+Pred(3) is attacking Maxi(4)
+Pred(3) attacked Maxi(4) for 4 damage against 2 defense for 2
+Maxi(4) wants to attack Pred(3)
+Maxi(4) is attacking Pred(3)
+Maxi(4) attacked Pred(3) for 3 damage against 4 defense for 0
+Maxi(5) wants to attack Pred(3)
+Maxi(5) is attacking Pred(3)
+Maxi(5) attacked Pred(3) for 2 damage against 0 defense for 2
+Maxi(6) wants to move NORTH
+Maxi(6) moving NORTH
+######
+#..M.#
+#...S#
+#..$.#
+#...D#
+##OC.#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 0,2
+Pred(2)	S	Scorponok	9	NORMAL	ALIVE	CLAWS 1,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	6	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to move SOUTH
+Pred(1) moving SOUTH
+Pred(1) wants to move WEST
+Pred(1) moving WEST
+Pred(2) wants to move SOUTH
+Pred(2) moving SOUTH
+Maxi(4) wants to attack Pred(2)
+Maxi(4) is attacking Pred(2)
+Maxi(4) attacked Pred(2) for 3 damage against 4 defense for 0
+Maxi(5) wants to attack Pred(2)
+Maxi(5) is attacking Pred(2)
+Maxi(5) attacked Pred(2) for 1 damage against 0 defense for 1
+Maxi(6) wants to attack Pred(2)
+Maxi(6) is attacking Pred(2)
+Maxi(6) attacked Pred(2) for 1 damage against 2 defense for 0
+######
+#....#
+#..M.#
+#..$S#
+#...D#
+##OC.#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 1,2
+Pred(2)	S	Scorponok	8	NORMAL	ALIVE	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	6	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to attack Maxi(6)
+Pred(1) is attacking Maxi(6)
+Pred(1) attacked Maxi(6) for 1 damage against 2 defense for 0
+Pred(2) wants to attack Maxi(4)
+Pred(2) is attacking Maxi(4)
+Pred(2) attacked Maxi(4) for 1 damage against 2 defense for 0
+Maxi(4) wants to attack Pred(2)
+Maxi(4) is attacking Pred(2)
+Maxi(4) attacked Pred(2) for 2 damage against 4 defense for 0
+Maxi(5) wants to attack Pred(2)
+Maxi(5) is attacking Pred(2)
+Maxi(5) attacked Pred(2) for 2 damage against 0 defense for 2
+Maxi(6) wants to attack Pred(2)
+Maxi(6) is attacking Pred(2)
+Maxi(6) attacked Pred(2) for 4 damage against 2 defense for 2
+######
+#....#
+#..M.#
+#..$S#
+#...D#
+##OC.#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 1,2
+Pred(2)	S	Scorponok	4	NORMAL	ALIVE	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	6	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to attack Maxi(6)
+Pred(1) is attacking Maxi(6)
+Pred(1) attacked Maxi(6) for 3 damage against 2 defense for 1
+Pred(2) wants to attack Maxi(4)
+Pred(2) is attacking Maxi(4)
+Pred(2) attacked Maxi(4) for 1 damage against 2 defense for 0
+Maxi(4) wants to attack Pred(2)
+Maxi(4) is attacking Pred(2)
+Maxi(4) attacked Pred(2) for 1 damage against 4 defense for 0
+Maxi(5) wants to attack Pred(2)
+Maxi(5) is attacking Pred(2)
+Maxi(5) attacked Pred(2) for 2 damage against 0 defense for 2
+Maxi(6) wants to attack Pred(2)
+Maxi(6) is attacking Pred(2)
+Maxi(6) attacked Pred(2) for 4 damage against 2 defense for 2
+######
+#....#
+#..M.#
+#..$$#
+#...D#
+##OC.#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	10	FAST	ALIVE	LASER 1,2
+Pred(2)	S	Scorponok	0	NORMAL	DEAD	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 4,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 4,2
+Maxi(6)	D	Dinobot	5	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to attack Maxi(6)
+Pred(1) is attacking Maxi(6)
+Pred(1) attacked Maxi(6) for 1 damage against 2 defense for 0
+Maxi(4) wants to move NORTH
+Maxi(4) moving NORTH
+Maxi(5) wants to move NORTH
+Maxi(5) moving NORTH
+Maxi(5) wants to move WEST
+Maxi(5) moving WEST
+Maxi(6) wants to attack Pred(1)
+Maxi(6) is attacking Pred(1)
+Maxi(6) attacked Pred(1) for 4 damage against 2 defense for 2
+######
+#....#
+#..M.#
+#..$$#
+#.OCD#
+##...#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	8	FAST	ALIVE	LASER 1,2
+Pred(2)	S	Scorponok	0	NORMAL	DEAD	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 3,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 3,2
+Maxi(6)	D	Dinobot	5	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to attack Maxi(4)
+Pred(1) is attacking Maxi(4)
+Pred(1) attacked Maxi(4) for 2 damage against 2 defense for 0
+Maxi(4) wants to attack Pred(1)
+Maxi(4) is attacking Pred(1)
+Maxi(4) attacked Pred(1) for 7 damage against 4 defense for 3
+Maxi(5) wants to attack Pred(1)
+Maxi(5) is attacking Pred(1)
+Maxi(5) attacked Pred(1) for 2 damage against 0 defense for 2
+Maxi(6) wants to attack Pred(1)
+Maxi(6) is attacking Pred(1)
+Maxi(6) attacked Pred(1) for 4 damage against 2 defense for 2
+######
+#....#
+#..M.#
+#..$$#
+#.OCD#
+##...#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	1	FAST	ALIVE	LASER 1,2
+Pred(2)	S	Scorponok	0	NORMAL	DEAD	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 3,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 3,2
+Maxi(6)	D	Dinobot	5	NORMAL	ALIVE	DEFENDER	4	2 3,3
+
+Pred(1) wants to attack Maxi(4)
+Pred(1) is attacking Maxi(4)
+Pred(1) attacked Maxi(4) for 1 damage against 2 defense for 0
+Maxi(4) wants to attack Pred(1)
+Maxi(4) is attacking Pred(1)
+Maxi(4) attacked Pred(1) for 3 damage against 4 defense for 0
+Maxi(5) wants to attack Pred(1)
+Maxi(5) is attacking Pred(1)
+Maxi(5) attacked Pred(1) for 3 damage against 0 defense for 3
+Maxi(6) wants to move STAY
+Maxi(6) moving STAY
+######
+#....#
+#..$.#
+#..$$#
+#.OCD#
+##...#
+######
+NAME   	S	H	STATE	INFO
+Pred(1)	M	Megatron	0	FAST	DEAD	LASER 1,2
+Pred(2)	S	Scorponok	0	NORMAL	DEAD	CLAWS 2,3
+Pred(3)	T	Terrorsaur	0	NORMAL	DEAD	TEETH 2,2
+Maxi(4)	O	Optimus Primal	6	NORMAL	ALIVE	LEADER	7	4 3,1
+Maxi(5)	C	Cheetor	7	FAST	ALIVE	SCOUT	3	0 3,2
+Maxi(6)	D	Dinobot	5	NORMAL	ALIVE	DEFENDER	4	2 3,3
+

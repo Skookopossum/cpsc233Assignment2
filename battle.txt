@@ -1,0 +1,11 @@
+3
+3
+0,0,PREDACON,P,King,10,C,F
+0,1
+0,2
+1,0
+1,1
+1,2
+2,0,WALL
+2,1
+2,2,MAXIMAL,O,Optimus,10,L,3,1
